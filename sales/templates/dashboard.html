@@ -1,0 +1,13 @@
+<h1>Dashboard</h1>
+
+<p>Total Sales: {{ total_sales }}</p>
+
+<h2>Sales by Month</h2>
+<ul>
+    {% for month, amount in monthly_data.items %}
+        <li>{{ month }} : {{ amount }}</li>
+    {% endfor %}
+</ul>
+
+<a href="/customers/">View Customers</a><br>
+<a href="/orders/">View Orders</a><br>

@@ -1,0 +1,19 @@
+<h1>Customers</h1>
+
+<table border="1">
+<tr>
+    <th>Code</th>
+    <th>Name</th>
+    <th>City</th>
+</tr>
+
+{% for c in customers %}
+<tr>
+    <td>{{ c.customer_code }}</td>
+    <td>{{ c.name }}</td>
+    <td>{{ c.city }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/dashboard/">Back</a>
